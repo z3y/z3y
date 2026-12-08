@@ -1,4 +1,5 @@
 ## Highlighted Projects
+- [Glim](https://github.com/z3y/glim) - GPU Lightmapper for Unity
 - [Graphlit](https://github.com/z3y/Graphlit) - Unity node shader editor for Toon and PBR shaders
 - [VRCMarker](https://github.com/z3y/VRCMarker) - VRChat World prefab for drawing 3D lines on PC and Quest
 - [VRCMarkerPro](https://z3y.gumroad.com/l/vrcm) - A redesigned and improved version of the free VRCMarker Prefab
